@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	<types>
+		<members>CommonUtils</members>
+		<members>RecordSyncUtil</members>
+		<name>ApexClass</name>
+	</types>
+	<types>
+		<members>ContactTrigger</members>
+		<name>ApexTrigger</name>
+	</types>
+	<types>
+		<members>FieldSyncMapping__mdt.SourceField__c</members>
+		<members>FieldSyncMapping__mdt.SourceObject__c</members>
+		<name>CustomField</name>
+	</types>
+	<types>
+		<members>FieldSyncMapping.Contact_OtherPhone</members>
+		<name>CustomMetadata</name>
+	</types>
+	<types>
+		<members>FieldSyncMapping__mdt</members>
+		<name>CustomObject</name>
+	</types>
+	<types>
+		<members>Contact.Contact_Account_Sync_Fields</members>
+		<name>FieldSet</name>
+	</types>
+	<version>65.0</version>
+</Package>

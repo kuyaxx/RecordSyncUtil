@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Defines field mapping relationships between source and target objects for automated record synchronization.
+Follows Label (MasterLabel) naming format: [SourceObjectNameWithout__c]_[SourceFieldNameWithout__c]</description>
+    <label>Field Sync Mapping</label>
+    <pluralLabel>Field Sync Mappings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>
